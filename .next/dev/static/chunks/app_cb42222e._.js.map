@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///home/shawn/redux-toolkit-setup-template/app/redux/store.js"],"sourcesContent":["import { configureStore } from \"@reduxjs/toolkit\";\nexport const store = configureStore({\n    reducer:{}\n})"],"names":[],"mappings":";;;;AAAA;;AACO,MAAM,QAAQ,IAAA,gNAAc,EAAC;IAChC,SAAQ,CAAC;AACb"}},
+    {"offset": {"line": 20, "column": 0}, "map": {"version":3,"sources":["file:///home/shawn/redux-toolkit-setup-template/app/providers.js"],"sourcesContent":["'use client';\n\nimport { Provider } from \"react-redux\";\nimport { store } from \"./redux/store\";\n\nexport default  function Providers ({ children })  {\n  return <Provider store={store}>{children}</Provider>;\n}"],"names":[],"mappings":";;;;;AAEA;AACA;AAHA;;;;AAKgB,SAAS,UAAW,EAAE,QAAQ,EAAE;IAC9C,qBAAO,6LAAC,wKAAQ;QAAC,OAAO,iIAAK;kBAAG;;;;;;AAClC;KAFyB"}}]
+}

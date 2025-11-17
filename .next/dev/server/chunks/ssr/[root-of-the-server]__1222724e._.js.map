@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///home/shawn/redux-toolkit-setup-template/app/page.tsx"],"sourcesContent":["import Image from \"next/image\";\nimport { useSelector, useDispatch } from \"react-redux\";\nimport { increment, decrement, reset } from \"./redux/slice/counterSlice\";\nimport { RootState } from \"./redux/store\";\nexport default function Home() {\n  const {count} = useSelector((state:RootState)=>state.counter);\n  console.log(count);\n  const dispatch = useDispatch()\n  return (\n   <div>\n    <h1>Hello World</h1>\n   </div>\n  );\n}\n"],"names":[],"mappings":";;;;;AACA;;;AAGe,SAAS;IACtB,MAAM,EAAC,KAAK,EAAC,GAAG,IAAA,6JAAW,EAAC,CAAC,QAAkB,MAAM,OAAO;IAC5D,QAAQ,GAAG,CAAC;IACZ,MAAM,WAAW,IAAA,6JAAW;IAC5B,qBACC,8OAAC;kBACA,cAAA,8OAAC;sBAAG;;;;;;;;;;;AAGR"}}]
+}

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///home/shawn/redux-toolkit-setup-template/app/redux/hooks.js"],"sourcesContent":["import { useDispatch, useSelector } from 'react-redux'\n\n// Use these typed hooks instead of plain useDispatch and useSelector\nexport const useAppDispatch = useDispatch\nexport const useAppSelector = useSelector\n\n"],"names":[],"mappings":";;;;;;AAAA;;AAGO,MAAM,iBAAiB,2KAAW;AAClC,MAAM,iBAAiB,2KAAW"}},
+    {"offset": {"line": 21, "column": 0}, "map": {"version":3,"sources":["file:///home/shawn/redux-toolkit-setup-template/app/page.tsx"],"sourcesContent":["'use client'\nimport Image from \"next/image\";\nimport { useAppSelector, useAppDispatch } from \"./redux/hooks\";\nimport { increment, decrement, reset } from \"./redux/slice/counterSlice\";\n\nexport default function Home() {\n  const {count} = useAppSelector((state)=>state.counter);\n  console.log(count);\n  const dispatch = useAppDispatch()\n  return (\n   <div>\n    <h1>Hello World</h1>\n   </div>\n  );\n}\n"],"names":[],"mappings":";;;;;AAEA;;;AAFA;;AAKe,SAAS;;IACtB,MAAM,EAAC,KAAK,EAAC,GAAG,IAAA,0IAAc;+BAAC,CAAC,QAAQ,MAAM,OAAO;;IACrD,QAAQ,GAAG,CAAC;IACZ,MAAM,WAAW,IAAA,0IAAc;IAC/B,qBACC,6LAAC;kBACA,cAAA,6LAAC;sBAAG;;;;;;;;;;;AAGR;GATwB;;QACN,0IAAc;QAEb,0IAAc;;;KAHT"}}]
+}

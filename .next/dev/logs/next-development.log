@@ -1,0 +1,750 @@
+[00:00:01.109] Server  LOG      ✓ Ready in 787ms
+[00:00:57.901] Server  LOG      ○ Compiling / ...
+[00:01:01.897] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:02.155] Browser WARN    Image with src "http://localhost:3000/vercel.svg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:01:56.167] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:29:11.069] Server  LOG      ✓ Compiled in 51ms
+[00:29:24.323] Server  ERROR   Store does not have a valid reducer. Make sure the argument passed to combineReducers is an object whose values are reducers.
+[00:29:24.371] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:29:24.419] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:29:24.606] Browser ERROR   uncaughtError: Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:29:55.735] Server  ERROR   Store does not have a valid reducer. Make sure the argument passed to combineReducers is an object whose values are reducers.
+[00:29:55.900] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:30:32.410] Server  LOG      ✓ Compiled in 73ms
+[00:30:33.265] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:31:19.606] Browser ERROR   ./app/provider.js:4:25
+Ecmascript file had an error
+  2 | import { store } from "./redux/store";
+  3 |
+> 4 | export default function Provider({ children }) {
+    |                         ^^^^^^^^
+  5 |   return <Provider store={store}>{children}</Provider>;
+  6 | }
+
+the name `Provider` is defined multiple times
+
+Import trace:
+  Server Component:
+    ./app/provider.js
+    ./app/layout.tsx
+[00:31:50.587] Server  ERROR    ⨯ ./app/provider.js:4:25
+Ecmascript file had an error
+  2 | import { store } from "./redux/store";
+  3 |
+> 4 | export default function Provider({ children }) {
+    |                         ^^^^^^^^
+  5 |   return <Provider store={store}>{children}</Provider>;
+  6 | }
+
+the name `Provider` is defined multiple times
+
+Import trace:
+  Server Component:
+    ./app/provider.js
+    ./app/layout.tsx
+
+
+[00:31:50.604] Browser ERROR   ./app/provider.js:4:25
+Ecmascript file had an error
+  2 | import { store } from "./redux/store";
+  3 |
+> 4 | export default function Provider({ children }) {
+    |                         ^^^^^^^^
+  5 |   return <Provider store={store}>{children}</Provider>;
+  6 | }
+
+the name `Provider` is defined multiple times
+
+Import trace:
+  Server Component:
+    ./app/provider.js
+    ./app/layout.tsx
+[00:31:51.914] Browser ERROR   ./app/provider.js:4:25
+Ecmascript file had an error
+  2 | import { store } from "./redux/store";
+  3 |
+> 4 | export default function Provider({ children }) {
+    |                         ^^^^^^^^
+  5 |   return <Provider store={store}>{children}</Provider>;
+  6 | }
+
+the name `Provider` is defined multiple times
+
+Import trace:
+  Server Component:
+    ./app/provider.js
+    ./app/layout.tsx
+[00:31:52.050] Browser ERROR   ./app/provider.js:4:25
+Ecmascript file had an error
+  2 | import { store } from "./redux/store";
+  3 |
+> 4 | export default function Provider({ children }) {
+    |                         ^^^^^^^^
+  5 |   return <Provider store={store}>{children}</Provider>;
+  6 | }
+
+the name `Provider` is defined multiple times
+
+Import trace:
+  Server Component:
+    ./app/provider.js
+    ./app/layout.tsx
+[00:31:52.799] Browser ERROR   ./app/provider.js:4:25
+Ecmascript file had an error
+  2 | import { store } from "./redux/store";
+  3 |
+> 4 | export default function Provider({ children }) {
+    |                         ^^^^^^^^
+  5 |   return <Provider store={store}>{children}</Provider>;
+  6 | }
+
+the name `Provider` is defined multiple times
+
+Import trace:
+  Server Component:
+    ./app/provider.js
+    ./app/layout.tsx
+[00:31:53.219] Browser ERROR   uncaughtError: Error: ./app/provider.js:4:25
+Ecmascript file had an error
+  2 | import { store } from "./redux/store";
+  3 |
+> 4 | export default function Provider({ children }) {
+    |                         ^^^^^^^^
+  5 |   return <Provider store={store}>{children}</Provider>;
+  6 | }
+
+the name `Provider` is defined multiple times
+
+Import trace:
+  Server Component:
+    ./app/provider.js
+    ./app/layout.tsx
+
+
+[00:31:53.365] Browser ERROR   ./app/provider.js:4:25
+Ecmascript file had an error
+  2 | import { store } from "./redux/store";
+  3 |
+> 4 | export default function Provider({ children }) {
+    |                         ^^^^^^^^
+  5 |   return <Provider store={store}>{children}</Provider>;
+  6 | }
+
+the name `Provider` is defined multiple times
+
+Import trace:
+  Server Component:
+    ./app/provider.js
+    ./app/layout.tsx
+[00:31:53.365] Browser ERROR   ./app/provider.js:4:25
+Ecmascript file had an error
+  2 | import { store } from "./redux/store";
+  3 |
+> 4 | export default function Provider({ children }) {
+    |                         ^^^^^^^^
+  5 |   return <Provider store={store}>{children}</Provider>;
+  6 | }
+
+the name `Provider` is defined multiple times
+
+Import trace:
+  Server Component:
+    ./app/provider.js
+    ./app/layout.tsx
+[00:31:53.657] Browser ERROR   ./app/provider.js:4:25
+Ecmascript file had an error
+  2 | import { store } from "./redux/store";
+  3 |
+> 4 | export default function Provider({ children }) {
+    |                         ^^^^^^^^
+  5 |   return <Provider store={store}>{children}</Provider>;
+  6 | }
+
+the name `Provider` is defined multiple times
+
+Import trace:
+  Server Component:
+    ./app/provider.js
+    ./app/layout.tsx
+[00:31:55.390] Browser ERROR   ./app/provider.js:4:25
+Ecmascript file had an error
+  2 | import { store } from "./redux/store";
+  3 |
+> 4 | export default function Provider({ children }) {
+    |                         ^^^^^^^^
+  5 |   return <Provider store={store}>{children}</Provider>;
+  6 | }
+
+the name `Provider` is defined multiple times
+
+Import trace:
+  Server Component:
+    ./app/provider.js
+    ./app/layout.tsx
+[00:32:27.874] Server  LOG      ✓ Compiled in 30ms
+[00:32:28.139] Server  ERROR   Store does not have a valid reducer. Make sure the argument passed to combineReducers is an object whose values are reducers.
+[00:32:28.188] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:32:28.317] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:32:29.192] Server  ERROR   Store does not have a valid reducer. Make sure the argument passed to combineReducers is an object whose values are reducers.
+[00:32:29.239] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:32:29.325] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:32:29.325] Browser ERROR   uncaughtError: Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:32:31.644] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:32:52.714] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:32:53.430] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:32:53.430] Browser ERROR   uncaughtError: Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:32:55.213] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:33:16.097] Server  ERROR    ⨯ ./app/layout.tsx:4:1
+Module not found: Can't resolve './provider'
+  2 | import { Geist, Geist_Mono } from "next/font/google";
+  3 | import "./globals.css";
+> 4 | import Provider from "./provider";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | const geistSans = Geist({
+  6 |   variable: "--font-geist-sans",
+  7 |   subsets: ["latin"],
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:33:16.101] Server  ERROR    ⨯ ./app/layout.tsx:4:1
+Module not found: Can't resolve './provider'
+  2 | import { Geist, Geist_Mono } from "next/font/google";
+  3 | import "./globals.css";
+> 4 | import Provider from "./provider";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | const geistSans = Geist({
+  6 |   variable: "--font-geist-sans",
+  7 |   subsets: ["latin"],
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:33:16.104] Server  ERROR    ⨯ ./app/layout.tsx:4:1
+Module not found: Can't resolve './provider'
+  2 | import { Geist, Geist_Mono } from "next/font/google";
+  3 | import "./globals.css";
+> 4 | import Provider from "./provider";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | const geistSans = Geist({
+  6 |   variable: "--font-geist-sans",
+  7 |   subsets: ["latin"],
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:33:16.105] Server  ERROR    ⨯ ./app/layout.tsx:4:1
+Module not found: Can't resolve './provider'
+  2 | import { Geist, Geist_Mono } from "next/font/google";
+  3 | import "./globals.css";
+> 4 | import Provider from "./provider";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | const geistSans = Geist({
+  6 |   variable: "--font-geist-sans",
+  7 |   subsets: ["latin"],
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:33:16.108] Server  ERROR    ⨯ ./app/layout.tsx:4:1
+Module not found: Can't resolve './provider'
+  2 | import { Geist, Geist_Mono } from "next/font/google";
+  3 | import "./globals.css";
+> 4 | import Provider from "./provider";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | const geistSans = Geist({
+  6 |   variable: "--font-geist-sans",
+  7 |   subsets: ["latin"],
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:33:16.111] Server  ERROR    ⨯ ./app/layout.tsx:4:1
+Module not found: Can't resolve './provider'
+  2 | import { Geist, Geist_Mono } from "next/font/google";
+  3 | import "./globals.css";
+> 4 | import Provider from "./provider";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | const geistSans = Geist({
+  6 |   variable: "--font-geist-sans",
+  7 |   subsets: ["latin"],
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:33:16.113] Server  ERROR    ⨯ ./app/layout.tsx:4:1
+Module not found: Can't resolve './provider'
+  2 | import { Geist, Geist_Mono } from "next/font/google";
+  3 | import "./globals.css";
+> 4 | import Provider from "./provider";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | const geistSans = Geist({
+  6 |   variable: "--font-geist-sans",
+  7 |   subsets: ["latin"],
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:33:16.113] Server  ERROR    ⨯ ./app/layout.tsx:4:1
+Module not found: Can't resolve './provider'
+  2 | import { Geist, Geist_Mono } from "next/font/google";
+  3 | import "./globals.css";
+> 4 | import Provider from "./provider";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | const geistSans = Geist({
+  6 |   variable: "--font-geist-sans",
+  7 |   subsets: ["latin"],
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:33:16.115] Server  ERROR    ⨯ ./app/layout.tsx:4:1
+Module not found: Can't resolve './provider'
+  2 | import { Geist, Geist_Mono } from "next/font/google";
+  3 | import "./globals.css";
+> 4 | import Provider from "./provider";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | const geistSans = Geist({
+  6 |   variable: "--font-geist-sans",
+  7 |   subsets: ["latin"],
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:33:16.115] Server  ERROR    ⨯ ./app/layout.tsx:4:1
+Module not found: Can't resolve './provider'
+  2 | import { Geist, Geist_Mono } from "next/font/google";
+  3 | import "./globals.css";
+> 4 | import Provider from "./provider";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | const geistSans = Geist({
+  6 |   variable: "--font-geist-sans",
+  7 |   subsets: ["latin"],
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:33:16.117] Server  ERROR    ⨯ ./app/layout.tsx:4:1
+Module not found: Can't resolve './provider'
+  2 | import { Geist, Geist_Mono } from "next/font/google";
+  3 | import "./globals.css";
+> 4 | import Provider from "./provider";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | const geistSans = Geist({
+  6 |   variable: "--font-geist-sans",
+  7 |   subsets: ["latin"],
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:33:16.118] Server  ERROR    ⨯ ./app/layout.tsx:4:1
+Module not found: Can't resolve './provider'
+  2 | import { Geist, Geist_Mono } from "next/font/google";
+  3 | import "./globals.css";
+> 4 | import Provider from "./provider";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | const geistSans = Geist({
+  6 |   variable: "--font-geist-sans",
+  7 |   subsets: ["latin"],
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:33:16.239] Browser ERROR   ./app/layout.tsx:4:1
+Module not found: Can't resolve './provider'
+  2 | import { Geist, Geist_Mono } from "next/font/google";
+  3 | import "./globals.css";
+> 4 | import Provider from "./provider";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | const geistSans = Geist({
+  6 |   variable: "--font-geist-sans",
+  7 |   subsets: ["latin"],
+
+https://nextjs.org/docs/messages/module-not-found
+[00:33:30.852] Server  ERROR    ⨯ ./app/layout.tsx:4:1
+Module not found: Can't resolve './provider'
+  2 | import { Geist, Geist_Mono } from "next/font/google";
+  3 | import "./globals.css";
+> 4 | import Provider from "./provider";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | const geistSans = Geist({
+  6 |   variable: "--font-geist-sans",
+  7 |   subsets: ["latin"],
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:33:30.990] Browser ERROR   ./app/layout.tsx:4:1
+Module not found: Can't resolve './provider'
+  2 | import { Geist, Geist_Mono } from "next/font/google";
+  3 | import "./globals.css";
+> 4 | import Provider from "./provider";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | const geistSans = Geist({
+  6 |   variable: "--font-geist-sans",
+  7 |   subsets: ["latin"],
+
+https://nextjs.org/docs/messages/module-not-found
+[00:33:39.574] Server  LOG      ✓ Compiled in 77ms
+[00:33:39.918] Server  ERROR   Store does not have a valid reducer. Make sure the argument passed to combineReducers is an object whose values are reducers.
+[00:33:40.010] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:33:40.630] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:33:40.749] Browser ERROR   uncaughtError: Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:33:42.531] Server  ERROR   Store does not have a valid reducer. Make sure the argument passed to combineReducers is an object whose values are reducers.
+[00:33:42.582] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:33:43.012] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:33:43.730] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:33:43.730] Browser ERROR   uncaughtError: Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:33:45.542] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:34:07.027] Browser ERROR   ./app/providers.js:4:41
+Parsing ecmascript source code failed
+  2 | import { store } from "./redux/store";
+  3 |
+> 4 | export default  Providers({ children }) {
+    |                                         ^
+  5 |   return <Provider store={store}>{children}</Provider>;
+  6 | }
+
+Expected ';', got '{'
+
+Import trace:
+  Server Component:
+    ./app/providers.js
+    ./app/layout.tsx
+[00:34:16.100] Server  LOG      ✓ Compiled in 41ms
+[00:34:16.240] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:34:16.932] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:34:17.095] Browser ERROR   uncaughtError: Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:34:18.823] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:34:47.284] Server  ERROR   Store does not have a valid reducer. Make sure the argument passed to combineReducers is an object whose values are reducers.
+[00:34:48.713] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:34:48.860] Browser ERROR   Store does not have a valid reducer. Make sure the argument passed to combineReducers is an object whose values are reducers.
+[00:34:52.046] Server  ERROR   Store does not have a valid reducer. Make sure the argument passed to combineReducers is an object whose values are reducers.
+[00:34:53.090] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:34:53.359] Browser ERROR   Store does not have a valid reducer. Make sure the argument passed to combineReducers is an object whose values are reducers.
+[00:34:58.858] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:34:58.967] Browser ERROR   Store does not have a valid reducer. Make sure the argument passed to combineReducers is an object whose values are reducers.
+[00:35:21.760] Server  LOG      ✓ Compiled in 81ms
+[00:37:26.428] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:37:35.059] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:38:18.247] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:38:24.685] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:38:36.585] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:38:41.609] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:42:58.937] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:43:26.707] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:43:29.991] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:43:42.749] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:43:53.813] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:45:23.518] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:45:23.893] Browser ERROR   uncaughtError: Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:45:31.699] Server  LOG      ✓ Compiled in 71ms
+[00:45:32.139] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:45:33.082] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:45:33.328] Browser ERROR   uncaughtError: Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:46:33.803] Server  LOG      ✓ Compiled in 27ms
+[00:46:34.231] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:46:34.982] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:46:35.606] Browser ERROR   uncaughtError: Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:48:05.757] Server  LOG      ✓ Compiled in 128ms
+[00:48:05.794] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:48:07.375] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:48:08.867] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:48:08.952] Server  LOG      ✓ Compiled in 271ms
+[00:48:10.699] Server  LOG     0
+[00:48:10.734] Browser ERROR   uncaughtError: Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:48:11.729] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:48:11.925] Browser LOG     0
+[00:48:11.925] Browser LOG     0
+[00:48:51.115] Server  LOG      ✓ Compiled in 33ms
+[00:48:51.194] Browser LOG     0
+[00:48:51.194] Browser LOG     0
+[00:48:56.285] Browser LOG     0
+[00:48:56.285] Browser LOG     0
+[00:48:56.285] Browser LOG     0
+[00:48:56.285] Browser LOG     0
+[00:49:18.022] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:49:18.082] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:49:18.953] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:49:19.232] Browser ERROR   uncaughtError: Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:50:50.750] Server  LOG      ✓ Compiled in 34ms
+[00:50:51.608] Browser ERROR   ./app/redux/store.js:10:13
+Parsing ecmascript source code failed
+   8 | })
+   9 |
+> 10 | export type RootState = ReturnType<typeof store.getState>;
+     |             ^^^^^^^^^
+  11 |
+
+Expected ',', got 'RootState'
+
+Import traces:
+  Client Component Browser:
+    ./app/redux/store.js [Client Component Browser]
+    ./app/providers.js [Client Component Browser]
+    ./app/providers.js [Server Component]
+    ./app/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/redux/store.js [Client Component SSR]
+    ./app/providers.js [Client Component SSR]
+    ./app/providers.js [Server Component]
+    ./app/layout.tsx [Server Component]
+[00:51:20.607] Browser ERROR   ./app/redux/store.js:11:13
+Parsing ecmascript source code failed
+   9 |
+  10 | // ⭐ Important TypeScript types
+> 11 | export type RootState = ReturnType<typeof store.getState>;
+     |             ^^^^^^^^^
+  12 | export type AppDispatch = typeof store.dispatch;
+  13 |
+
+Expected ',', got 'RootState'
+
+Import traces:
+  Client Component Browser:
+    ./app/redux/store.js [Client Component Browser]
+    ./app/providers.js [Client Component Browser]
+    ./app/providers.js [Server Component]
+    ./app/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/redux/store.js [Client Component SSR]
+    ./app/providers.js [Client Component SSR]
+    ./app/providers.js [Server Component]
+    ./app/layout.tsx [Server Component]
+[00:51:29.022] Server  LOG      ✓ Compiled in 51ms
+[00:51:29.606] Browser ERROR   ./app/redux/store.js:11:59
+Parsing ecmascript source code failed
+   9 |
+  10 | // ⭐ Important TypeScript types
+> 11 | export const RootState = ReturnType<typeof store.getState>;
+     |                                                           ^
+  12 | export const AppDispatch = typeof store.dispatch;
+  13 |
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./app/redux/store.js [Client Component Browser]
+    ./app/providers.js [Client Component Browser]
+    ./app/providers.js [Server Component]
+    ./app/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/redux/store.js [Client Component SSR]
+    ./app/providers.js [Client Component SSR]
+    ./app/providers.js [Server Component]
+    ./app/layout.tsx [Server Component]
+[00:51:33.607] Browser ERROR   ./app/redux/store.js:11:59
+Parsing ecmascript source code failed
+   9 |
+  10 | // ⭐ Important TypeScript types
+> 11 | export const RootState = ReturnType<typeof store.getState>;
+     |                                                           ^
+  12 | export const AppDispatch = typeof store.dispatch;
+  13 |
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./app/redux/store.js [Client Component Browser]
+    ./app/providers.js [Client Component Browser]
+    ./app/providers.js [Server Component]
+    ./app/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/redux/store.js [Client Component SSR]
+    ./app/providers.js [Client Component SSR]
+    ./app/providers.js [Server Component]
+    ./app/layout.tsx [Server Component]
+[00:51:47.606] Browser ERROR   ./app/redux/store.js:11:61
+Parsing ecmascript source code failed
+   9 |
+  10 | // ⭐ Important TypeScript types
+> 11 | export const RootState = ReturnType<typeof store.getState()>;
+     |                                                             ^
+  12 | export const AppDispatch = typeof store.dispatch;
+  13 |
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./app/redux/store.js [Client Component Browser]
+    ./app/providers.js [Client Component Browser]
+    ./app/providers.js [Server Component]
+    ./app/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/redux/store.js [Client Component SSR]
+    ./app/providers.js [Client Component SSR]
+    ./app/providers.js [Server Component]
+    ./app/layout.tsx [Server Component]
+[00:52:06.358] Server  LOG      ✓ Compiled in 92ms
+[00:52:06.607] Browser ERROR   ./app/redux/store.js:11:13
+Parsing ecmascript source code failed
+   9 |
+  10 | // ⭐ Important TypeScript types
+> 11 | export type RootState = ReturnType<typeof store.getState>;
+     |             ^^^^^^^^^
+  12 | export type AppDispatch = typeof store.dispatch;
+  13 |
+
+Expected ',', got 'RootState'
+
+Import traces:
+  Client Component Browser:
+    ./app/redux/store.js [Client Component Browser]
+    ./app/providers.js [Client Component Browser]
+    ./app/providers.js [Server Component]
+    ./app/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/redux/store.js [Client Component SSR]
+    ./app/providers.js [Client Component SSR]
+    ./app/providers.js [Server Component]
+    ./app/layout.tsx [Server Component]
+[00:52:09.606] Browser ERROR   ./app/redux/store.js:11:13
+Parsing ecmascript source code failed
+   9 |
+  10 | // ⭐ Important TypeScript types
+> 11 | export type RootState = ReturnType<typeof store.getState>;
+     |             ^^^^^^^^^
+  12 | export type AppDispatch = typeof store.dispatch;
+  13 |
+
+Expected ',', got 'RootState'
+
+Import traces:
+  Client Component Browser:
+    ./app/redux/store.js [Client Component Browser]
+    ./app/providers.js [Client Component Browser]
+    ./app/providers.js [Server Component]
+    ./app/layout.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/redux/store.js [Client Component SSR]
+    ./app/providers.js [Client Component SSR]
+    ./app/providers.js [Server Component]
+    ./app/layout.tsx [Server Component]
+[00:52:54.336] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:52:54.336] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:52:54.346] Server  LOG      ✓ Compiled in 63ms
+[00:52:54.746] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:52:55.098] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:52:56.878] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:52:57.609] Browser ERROR   uncaughtError: Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:53:09.951] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:53:10.605] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:53:11.606] Browser ERROR   uncaughtError: Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:53:22.153] Server  ERROR    ⨯ Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:53:23.154] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:53:23.349] Browser ERROR   uncaughtError: Error: This function is not supported in React Server Components. Please only use this export in a Client Component.
+[00:53:35.601] Server  LOG     0
+[00:53:36.230] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:53:36.525] Browser LOG     0
+[00:53:36.525] Browser LOG     0
+[00:53:39.574] Server  LOG     0
+[00:53:40.071] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:53:40.203] Browser LOG     0
+[00:53:40.203] Browser LOG     0
+[00:54:07.847] Server  LOG      ✓ Compiled in 40ms
+[00:54:07.928] Browser LOG     0
+[00:54:07.928] Browser LOG     0
+[00:54:13.685] Server  LOG      ✓ Compiled in 31ms
+[00:54:13.767] Browser LOG     0
+[00:54:13.767] Browser LOG     0
+[00:54:25.768] Server  LOG      ✓ Compiled in 59ms
+[00:54:25.846] Browser LOG     0
+[00:54:25.846] Browser LOG     0
+[00:54:46.988] Server  LOG      ✓ Compiled in 75ms
+[00:54:47.104] Browser LOG     0
+[00:54:47.104] Browser LOG     0
+[00:54:55.572] Server  LOG      ✓ Compiled in 41ms
+[00:54:55.655] Browser LOG     0
+[00:54:55.655] Browser LOG     0
+[00:55:03.924] Server  LOG      ✓ Compiled in 141ms
+[00:55:04.005] Browser LOG     0
+[00:55:04.005] Browser LOG     0
+[00:55:10.595] Server  LOG      ✓ Compiled in 27ms
+[00:55:10.671] Browser LOG     0
+[00:55:10.671] Browser LOG     0
+[00:56:49.551] Server  LOG      ✓ Compiled in 67ms
+[00:56:49.627] Browser LOG     0
+[00:56:49.627] Browser LOG     0
+[00:56:53.302] Browser LOG     1
+[00:56:53.302] Browser LOG     1
+[00:56:53.737] Browser LOG     2
+[00:56:53.737] Browser LOG     2
+[00:56:54.052] Browser LOG     3
+[00:56:54.052] Browser LOG     3
+[00:56:54.214] Browser LOG     4
+[00:56:54.214] Browser LOG     4
+[00:56:56.029] Browser LOG     5
+[00:56:56.029] Browser LOG     5
+[00:56:56.222] Browser LOG     6
+[00:56:56.222] Browser LOG     6
+[00:56:56.720] Browser LOG     7
+[00:56:56.720] Browser LOG     7
+[00:58:08.497] Server  LOG      ✓ Compiled in 52ms
+[00:58:08.571] Browser LOG     7
+[00:58:08.571] Browser LOG     7
+[00:58:13.701] Browser LOG     6
+[00:58:13.701] Browser LOG     6
+[00:58:14.109] Browser LOG     5
+[00:58:14.109] Browser LOG     5
+[00:58:14.288] Browser LOG     4
+[00:58:14.288] Browser LOG     4
+[00:58:14.461] Browser LOG     3
+[00:58:14.461] Browser LOG     3
+[00:58:14.638] Browser LOG     2
+[00:58:14.638] Browser LOG     2
+[00:58:14.829] Browser LOG     1
+[00:58:14.829] Browser LOG     1
+[00:58:15.119] Browser LOG     0
+[00:58:15.119] Browser LOG     0
+[00:58:15.506] Browser LOG     -1
+[00:58:15.506] Browser LOG     -1
+[00:58:16.866] Browser LOG     0
+[00:58:16.866] Browser LOG     0
+[00:58:31.846] Server  LOG      ✓ Compiled in 41ms
+[00:58:31.921] Browser LOG     0
+[00:58:31.924] Browser LOG     0
+[00:58:37.272] Browser LOG     1
+[00:58:37.272] Browser LOG     1
+[00:58:38.391] Browser LOG     0
+[00:58:38.391] Browser LOG     0
+[00:58:52.507] Server  LOG      ✓ Compiled in 44ms
+[00:59:02.504] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:59:06.960] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:06:21.588] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:08:05.957] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold

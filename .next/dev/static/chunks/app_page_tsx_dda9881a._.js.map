@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///home/shawn/redux-toolkit-setup-template/app/page.tsx"],"sourcesContent":["'use client'\nimport Image from \"next/image\";\nimport { useSelector, useDispatch } from \"react-redux\";\nimport { increment, decrement, reset } from \"./redux/slice/counterSlice\";\nimport { RootState } from \"./redux/store\";\nexport default function Home() {\n  const {count} = useSelector((state:RootState)=>state.counter);\n  const dispatch = useDispatch()\n  return (\n   <div className=\"flex flex-row items-center justify-center h-screen gap-4\">\n    <button onClick={()=>dispatch(increment())}>Increment</button>\n    <span>{count}</span>\n    <button onClick={()=>dispatch(decrement())} disabled={count === 0}>Decrement</button>\n   </div>\n  );\n}\n"],"names":[],"mappings":";;;;;AAEA;AACA;;;AAHA;;;AAKe,SAAS;;IACtB,MAAM,EAAC,KAAK,EAAC,GAAG,IAAA,2KAAW;4BAAC,CAAC,QAAkB,MAAM,OAAO;;IAC5D,MAAM,WAAW,IAAA,2KAAW;IAC5B,qBACC,6LAAC;QAAI,WAAU;;0BACd,6LAAC;gBAAO,SAAS,IAAI,SAAS,IAAA,qJAAS;0BAAK;;;;;;0BAC5C,6LAAC;0BAAM;;;;;;0BACP,6LAAC;gBAAO,SAAS,IAAI,SAAS,IAAA,qJAAS;gBAAK,UAAU,UAAU;0BAAG;;;;;;;;;;;;AAGvE;GAVwB;;QACN,2KAAW;QACV,2KAAW;;;KAFN"}}]
+}
